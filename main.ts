@@ -42,3 +42,7 @@ writeFileSync(
     game_path_max_bytes: 1000,
   }),
 );
+
+// Read the dossier back to confirm the hand-in landed on disk.
+const dossierBytes = statSync(join(out, 'dossier.json')).size;
+console.log('Terbang Nusantara dossier written: ' + dossierBytes + ' bytes.');
