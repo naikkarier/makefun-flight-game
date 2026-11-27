@@ -1,0 +1,1 @@
+{"shots":[{"name":"1-start","url":"index.html?seed=terbang-1&shot=start","wait":600},{"name":"2-play","url":"index.html?seed=terbang-1&shot=play","wait":600},{"name":"3-runway","url":"index.html?seed=terbang-1&shot=ring","wait":600},{"name":"4-end","url":"index.html?seed=terbang-1&shot=end","wait":600}]}
